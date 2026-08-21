@@ -1,0 +1,8 @@
+{
+  "name": "Remix گل و گیاه شریفی",
+  "description": "سیستم جامع حسابداری، فروش، انبارداری و دفتر معین فروشگاه گل و گیاه شریفی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
