@@ -11,7 +11,8 @@ import {
   Store,
   Smartphone,
   BarChart3,
-  FileSpreadsheet
+  FileSpreadsheet,
+  Download
 } from 'lucide-react';
 import { StoreSettings } from '../types';
 import { toPersianDigits } from '../utils/formatters';
@@ -135,4 +136,5 @@ export const Navbar: React.FC<NavbarProps> = ({
     </header>
   );
 };
+
 

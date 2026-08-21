@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca" />
+      <stop offset="50%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  <g transform="translate(96, 96)" filter="url(#shadow)">
+    <!-- Store & Flower Icon -->
+    <path d="M160 32C89.3 32 32 89.3 32 160C32 230.7 89.3 288 160 288C230.7 288 288 230.7 288 160C288 89.3 230.7 32 160 32Z" fill="white" opacity="0.12"/>
+    <path d="M160 48C98.1 48 48 98.1 48 160C48 221.9 98.1 272 160 272C221.9 272 272 221.9 272 160C272 98.1 221.9 48 160 48Z" fill="none" stroke="white" stroke-width="12" stroke-linecap="round"/>
+    
+    <!-- Plant / Leaves vector -->
+    <path d="M160 224V112M160 112C160 112 112 96 96 144C80 192 160 192 160 192M160 144C160 144 208 128 224 176C240 224 160 224 160 224" fill="none" stroke="#34d399" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="160" cy="112" r="14" fill="#fbbf24"/>
+  </g>
+</svg>

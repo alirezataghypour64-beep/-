@@ -4,14 +4,15 @@ import {
   ShoppingCart, 
   Package, 
   Users, 
-  Plus,
-  Menu,
-  BookOpen,
-  ShoppingBag,
-  Settings,
-  X,
-  Smartphone,
-  FileSpreadsheet
+  Plus, 
+  Menu, 
+  BookOpen, 
+  ShoppingBag, 
+  Settings, 
+  X, 
+  Smartphone, 
+  FileSpreadsheet,
+  Download
 } from 'lucide-react';
 import { StoreSettings } from '../types';
 import { toPersianDigits } from '../utils/formatters';
